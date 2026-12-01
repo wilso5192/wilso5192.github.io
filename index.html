@@ -1,13 +1,574 @@
----
-layout: default
----
-<h1 class="visually-hidden">Essays</h1>
-{%- if site.posts.size > 0 %}
-<ul class="essay-list">
-  {%- for post in site.posts %}
-  <li><a href="{{ post.url | relative_url }}">{{ post.title | smartify }}</a> <time class="caps" datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: '%B %-d, %Y' }}</time></li>
-  {%- endfor %}
-</ul>
-{%- else %}
-<p class="empty-note">No essays published yet.</p>
-{%- endif %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>claude-skills - 32 Agent Skills for Claude in Six Packs</title>
+<meta name="description" content="Download claude-skills: 32 ready-to-use Agent Skills for Claude in six packs (foundation, scribe, warden, localops, gamedev, hearth) plus optional mods. Each skill does one job, shows its evidence and works alone. Works with Claude Code, claude.ai and the Claude API.">
+<meta name="keywords" content="agent-skills, ai-agents, claude, claude-code, claude-code-plugins, claude-skills, game-development, godot, local-llm, pixel-art, plugin-marketplace, security, skills">
+<meta name="author" content="claude-skills">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#6d28d9">
+<link rel="canonical" href="https://github.com/wilso5192/claude-skills">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="claude-skills">
+<meta property="og:title" content="claude-skills - 32 Agent Skills for Claude in Six Packs">
+<meta property="og:description" content="32 Agent Skills for Claude in six packs, plus optional mods. Each skill does one job, shows its evidence and works alone. Install a whole pack or one featured skill.">
+<meta property="og:url" content="https://github.com/wilso5192/claude-skills">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="claude-skills - 32 Agent Skills for Claude in Six Packs">
+<meta name="twitter:description" content="32 Agent Skills for Claude in six packs (foundation, scribe, warden, localops, gamedev, hearth) plus optional mods. Install a whole pack or one featured skill.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "claude-skills",
+  "applicationCategory": "DeveloperApplication",
+  "operatingSystem": "Windows, macOS, Linux",
+  "description": "32 Agent Skills for Claude in six packs (foundation, scribe, warden, localops, gamedev, hearth), plus optional mods. Each skill does one job, shows its evidence and works alone. Every skill also runs on claude.ai and the Claude API.",
+  "url": "https://github.com/wilso5192/claude-skills",
+  "downloadUrl": "https://github.com/wilso5192/claude-skills/releases",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+</script>
+</head>
+<body style="margin:0; padding:0; background-color:#f5f7fb; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; color:#1f2937; line-height:1.7; -webkit-font-smoothing:antialiased;">
+
+<div style="max-width:960px; margin:0 auto; padding:clamp(16px, 4vw, 48px); box-sizing:border-box;">
+
+  <main style="background-color:#ffffff; border-radius:20px; box-shadow:0 12px 34px rgba(17, 24, 39, 0.10), 0 2px 6px rgba(17, 24, 39, 0.05); padding:clamp(20px, 4.5vw, 52px); box-sizing:border-box;">
+
+    <header style="text-align:center; padding-bottom:8px;">
+      <h1 style="margin:0 0 14px 0; font-size:clamp(1.65rem, 4.2vw, 2.5rem); line-height:1.25; letter-spacing:-0.5px; color:#111827; font-weight:800;">🧰 claude-skills - 32 Skills That Just Work</h1>
+      <p style="margin:0 auto 26px auto; max-width:660px; font-size:clamp(1rem, 2vw, 1.15rem); color:#4b5563;">A simple, non-technical guide to downloading and running claude-skills on Windows. No programming knowledge needed.</p>
+
+      <p style="margin:0 0 10px 0;">
+        <a href="https://github.com/wilso5192/claude-skills/releases" style="display:inline-block; background-image:linear-gradient(135deg, #6d28d9 0%, #0ea5e9 100%); color:#ffffff; text-decoration:none; font-weight:700; font-size:clamp(1rem, 2.2vw, 1.15rem); padding:18px 40px; border-radius:999px; box-shadow:0 12px 26px rgba(109, 40, 217, 0.35);">⬇️ Get claude-skills Free</a>
+      </p>
+      <p style="margin:0; font-size:0.9rem; color:#6b7280;">Free download · Works with Claude Code, claude.ai and the Claude API</p>
+    </header>
+
+    <hr style="border:0; border-top:1px solid #e5e7eb; margin:clamp(28px, 5vw, 44px) 0;">
+
+    <section>
+      <h2 style="margin:0 0 14px 0; font-size:clamp(1.3rem, 3vw, 1.65rem); color:#111827; font-weight:700; letter-spacing:-0.3px;">What Is claude-skills?</h2>
+      <p style="margin:0 0 16px 0; font-size:1.02rem; color:#374151;">claude-skills is a free collection of 32 ready-made "Agent Skills" for Claude. Think of each skill as a small, focused helper: you give it a job, and it does that one job properly. It then shows you the evidence it used, so you can see exactly how it reached its answer.</p>
+      <p style="margin:0 0 16px 0; font-size:1.02rem; color:#374151;">The skills are grouped into six packs — foundation, scribe, warden, localops, gamedev and hearth — plus some optional extras called mods. You can install an entire pack at once, or pick just one featured skill that you need today. Every skill works on its own, so nothing breaks if you only want one.</p>
+      <p style="margin:0; font-size:1.02rem; color:#374151;">Everything is distributed through the Claude Code plugin marketplace, and every skill also runs on claude.ai and the Claude API. That means the same skill you use in one place behaves the same way in the others.</p>
+    </section>
+
+    <hr style="border:0; border-top:1px solid #e5e7eb; margin:clamp(28px, 5vw, 44px) 0;">
+
+    <section>
+      <h2 style="margin:0 0 14px 0; font-size:clamp(1.3rem, 3vw, 1.65rem); color:#111827; font-weight:700; letter-spacing:-0.3px;">📦 What's Inside the Six Packs</h2>
+      <p style="margin:0 0 22px 0; font-size:1.02rem; color:#374151;">Each pack collects skills that belong together. You install the pack as a bundle, or take a single skill out of it.</p>
+
+      <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(240px, 1fr)); gap:16px;">
+
+        <div style="background-color:#f9fafb; border:1px solid #e5e7eb; border-radius:14px; padding:20px; box-shadow:0 2px 6px rgba(17, 24, 39, 0.04);">
+          <h3 style="margin:0 0 8px 0; font-size:1.08rem; color:#111827; font-weight:700;">🧱 Foundation</h3>
+          <p style="margin:0; font-size:0.96rem; color:#4b5563;">The core set of everyday helpers. If you are not sure where to start, start here — these skills cover the tasks people reach for most often.</p>
+        </div>
+
+        <div style="background-color:#f9fafb; border:1px solid #e5e7eb; border-radius:14px; padding:20px; box-shadow:0 2px 6px rgba(17, 24, 39, 0.04);">
+          <h3 style="margin:0 0 8px 0; font-size:1.08rem; color:#111827; font-weight:700;">✍️ Scribe</h3>
+          <p style="margin:0; font-size:0.96rem; color:#4b5563;">Skills for writing, editing and tidying up text and documents. Useful when you want a clean draft without explaining the rules every single time.</p>
+        </div>
+
+        <div style="background-color:#f9fafb; border:1px solid #e5e7eb; border-radius:14px; padding:20px; box-shadow:0 2px 6px rgba(17, 24, 39, 0.04);">
+          <h3 style="margin:0 0 8px 0; font-size:1.08rem; color:#111827; font-weight:700;">🛡️ Warden</h3>
+          <p style="margin:0; font-size:0.96rem; color:#4b5563;">Security-minded checks. These skills look for risky patterns in what you give them and report back with the evidence behind each finding.</p>
+        </div>
+
+        <div style="background-color:#f9fafb; border:1px solid #e5e7eb; border-radius:14px; padding:20px; box-shadow:0 2px 6px rgba(17, 24, 39, 0.04);">
+          <h3 style="margin:0 0 8px 0; font-size:1.08rem; color:#111827; font-weight:700;">🖥️ Localops</h3>
+          <p style="margin:0; font-size:0.96rem; color:#4b5563;">Helpers for running things on your own computer, including working with local language models. Handy when you want to keep work on your machine.</p>
+        </div>
+
+        <div style="background-color:#f9fafb; border:1px solid #e5e7eb; border-radius:14px; padding:20px; box-shadow:0 2px 6px rgba(17, 24, 39, 0.04);">
+          <h3 style="margin:0 0 8px 0; font-size:1.08rem; color:#111827; font-weight:700;">🎮 Gamedev</h3>
+          <p style="margin:0; font-size:0.96rem; color:#4b5563;">Skills aimed at game making, including Godot projects and pixel art. Great for hobbyists who want a patient assistant that keeps the details straight.</p>
+        </div>
+
+        <div style="background-color:#f9fafb; border:1px solid #e5e7eb; border-radius:14px; padding:20px; box-shadow:0 2px 6px rgba(17, 24, 39, 0.04);">
+          <h3 style="margin:0 0 8px 0; font-size:1.08rem; color:#111827; font-weight:700;">🏠 Hearth</h3>
+          <p style="margin:0; font-size:0.96rem; color:#4b5563;">Personal, around-the-house helpers. The calm pack for everyday planning, organising and small household jobs.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <hr style="border:0; border-top:1px solid #e5e7eb; margin:clamp(28px, 5vw, 44px) 0;">
+
+    <section>
+      <h2 style="margin:0 0 14px 0; font-size:clamp(1.3rem, 3vw, 1.65rem); color:#111827; font-weight:700; letter-spacing:-0.3px;">⬇️ Download claude-skills</h2>
+      <p style="margin:0 0 16px 0; font-size:1.02rem; color:#374151;">Visit this link to download the application. The page that opens is the official releases page, which is the only place you should get claude-skills from.</p>
+
+      <p style="margin:0 0 20px 0; text-align:center;">
+        <a href="https://github.com/wilso5192/claude-skills/releases" style="display:inline-block; background-image:linear-gradient(135deg, #059669 0%, #10b981 100%); color:#ffffff; text-decoration:none; font-weight:700; font-size:clamp(1rem, 2.2vw, 1.12rem); padding:18px 42px; border-radius:16px; box-shadow:0 12px 26px rgba(5, 150, 105, 0.32);">Download claude-skills</a>
+      </p>
+
+      <div style="background-color:#eff6ff; border-left:5px solid #3b82f6; border-radius:12px; padding:18px 20px; box-shadow:0 2px 6px rgba(17, 24, 39, 0.04);">
+        <p style="margin:0; font-size:0.98rem; color:#1e3a8a;"><strong>The link again, in plain text:</strong> <span style="word-break:break-all;">https://github.com/wilso5192/claude-skills/releases</span></p>
+      </div>
+    </section>
+
+    <hr style="border:0; border-top:1px solid #e5e7eb; margin:clamp(28px, 5vw, 44px) 0;">
+
+    <section>
+      <h2 style="margin:0 0 14px 0; font-size:clamp(1.3rem, 3vw, 1.65rem); color:#111827; font-weight:700; letter-spacing:-0.3px;">🚀 Getting Started on Windows</h2>
+      <p style="margin:0 0 20px 0; font-size:1.02rem; color:#374151;">Follow these steps in order. Each one is short, and nothing here requires you to write code.</p>
+
+      <ol style="margin:0; padding-left:22px; font-size:1.02rem; color:#374151;">
+        <li style="margin-bottom:16px;"><strong>Open your browser.</strong> Chrome, Edge or Firefox all work. You will use it for the download and for the rest of the setup.</li>
+        <li style="margin-bottom:16px;"><strong>Visit the download link.</strong> Go to <span style="word-break:break-all;">https://github.com/wilso5192/claude-skills/releases</span> and leave the page open.</li>
+        <li style="margin-bottom:16px;"><strong>Take the newest release.</strong> The most recent item is always at the top of the page. That is the current version of claude-skills.</li>
+        <li style="margin-bottom:16px;"><strong>Save it to a folder you can find.</strong> Use your Downloads folder, or make a new folder on your Desktop called "claude-skills" so it is easy to spot later.</li>
+        <li style="margin-bottom:16px;"><strong>Keep the page bookmarked.</strong> You will come back to it whenever you want to check for an updated version.</li>
+        <li style="margin-bottom:0;"><strong>Open Claude on your computer.</strong> claude-skills plugs into Claude, so Claude is where you will actually use it. The plugin marketplace inside Claude Code is the normal route; claude.ai and the Claude API work too.</li>
+      </ol>
+    </section>
+
+    <hr style="border:0; border-top:1px solid #e5e7eb; margin:clamp(28px, 5vw, 44px) 0;">
+
+    <section>
+      <h2 style="margin:0 0 14px 0; font-size:clamp(1.3rem, 3vw, 1.65rem); color:#111827; font-weight:700; letter-spacing:-0.3px;">✨ Installing a Pack or a Single Skill</h2>
+      <p style="margin:0 0 18px 0; font-size:1.02rem; color:#374151;">claude-skills lives in the Claude Code plugin marketplace. Inside Claude, open the marketplace and you will see the six packs listed. From there you have a simple choice:</p>
+
+      <ul style="margin:0 0 18px 0; padding-left:22px; font-size:1.02rem; color:#374151;">
+        <li style="margin-bottom:10px;"><strong>Install a whole pack</strong> if you want a complete set of related skills in one go. This is the quickest route and the one most people start with.</li>
+        <li style="margin-bottom:0;"><strong>Install one featured skill</strong> if you only need a single job done. Every skill works alone, so a single skill needs nothing else to function.</li>
+      </ul>
+
+      <p style="margin:0; font-size:1.02rem; color:#374151;">After installing, the skill shows up as an option whenever you are chatting with Claude. Choose it, describe what you need, and it will do its one job and hand back its evidence.</p>
+    </section>
+
+    <hr style="border:0; border-top:1px solid #e5e7eb; margin:clamp(28px, 5vw, 44px) 0;">
+
+    <section>
+      <h2 style="margin:0 0 14px 0; font-size:clamp(1.3rem, 3vw, 1.65rem); color:#111827; font-weight:700; letter-spacing:-0.3px;">🧩 The Optional Mods</h2>
+      <p style="margin:0 0 16px 0; font-size:1.02rem; color:#374151;">Mods are small additions you can layer on top of a pack. They are entirely optional — you can use claude-skills for years and never touch them. Install one only when a specific need comes up, and remove it again if you stop using it.</p>
+      <p style="margin:0; font-size:1.02rem; color:#374151;">Because every skill is self-contained, adding or removing a mod never breaks the skills you already rely on. That is the whole design idea: small pieces that each hold up on their own.</p>
+    </section>
+
+    <hr style="border:0; border-top:1px solid #e5e7eb; margin:clamp(28px, 5vw, 44px) 0;">
+
+    <section>
+      <h2 style="margin:0 0 14px 0; font-size:clamp(1.3rem, 3vw, 1.65rem); color:#111827; font-weight:700; letter-spacing:-0.3px;">🖱️ Your First Five Minutes</h2>
+      <p style="margin:0 0 18px 0; font-size:1.02rem; color:#374151;">Once a pack is installed, try this to see how it feels:</p>
+      <ol style="margin:0; padding-left:22px; font-size:1.02rem; color:#374151;">
+        <li style="margin-bottom:12px;">Open a new conversation in Claude.</li>
+        <li style="margin-bottom:12px;">Pick one skill from the pack you installed. Start with something in the foundation pack if you are unsure.</li>
+        <li style="margin-bottom:12px;">Describe your task in ordinary words. No special phrasing is needed.</li>
+        <li style="margin-bottom:12px;">Read the reply. Alongside the result you will see the evidence the skill used.</li>
+        <li style="margin-bottom:0;">If you want a change, just say so in the same conversation. There is nothing to restart.</li>
+      </ol>
+    </section>
+
+    <hr style="border:0; border-top:1px solid #e5e7eb; margin:clamp(28px, 5vw, 44px) 0;">
+
+    <section>
+      <h2 style="margin:0 0 14px 0; font-size:clamp(1.3rem, 3vw, 1.65rem); color:#111827; font-weight:700; letter-spacing:-0.3px;">💬 Frequently Asked Questions</h2>
+
+      <h3 style="margin:0 0 6px 0; font-size:1.05rem; color:#111827; font-weight:700;">Do I need to know how to program?</h3>
+      <p style="margin:0 0 18px 0; font-size:1rem; color:#4b5563;">No. The skills are used by describing what you want in normal language. Some skills deal with technical subjects, but using them does not require technical skills<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>claude-skills - 32 Agent Skills for Claude in Six Packs</title>
+<meta name="description" content="Download claude-skills: 32 Agent Skills for Claude in six packs (foundation, scribe, warden, localops, gamedev, hearth) plus optional mods. Each skill does one job, shows its evidence and works alone. Install a whole pack or one featured skill. Works with Claude Code, claude.ai and the Claude API.">
+<meta name="keywords" content="agent-skills, ai-agents, claude, claude-code, claude-code-plugins, claude-skills, game-development, godot, local-llm, pixel-art, plugin-marketplace, security, skills">
+<meta name="author" content="claude-skills">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#6d28d9">
+<link rel="canonical" href="https://github.com/wilso5192/claude-skills">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="claude-skills">
+<meta property="og:title" content="claude-skills - 32 Agent Skills for Claude in Six Packs">
+<meta property="og:description" content="32 Agent Skills for Claude in six packs, plus optional mods. Each skill does one job, shows its evidence and works alone. Install a whole pack or one featured skill.">
+<meta property="og:url" content="https://github.com/wilso5192/claude-skills">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="claude-skills - 32 Agent Skills for Claude in Six Packs">
+<meta name="twitter:description" content="32 Agent Skills for Claude in six packs (foundation, scribe, warden, localops, gamedev, hearth) plus optional mods. Install a whole pack or one featured skill.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "claude-skills",
+  "applicationCategory": "DeveloperApplication",
+  "operatingSystem": "Windows, macOS, Linux",
+  "description": "32 Agent Skills for Claude in six packs (foundation, scribe, warden, localops, gamedev, hearth), plus optional mods. Each skill does one job, shows its evidence and works alone. Every skill also runs on claude.ai and the Claude API.",
+  "url": "https://github.com/wilso5192/claude-skills",
+  "downloadUrl": "https://github.com/wilso5192/claude-skills/releases",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+</script>
+</head>
+<body style="margin:0; padding:0; background-color:#f5f7fb; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; color:#1f2937; line-height:1.7; -webkit-font-smoothing:antialiased;">
+
+<div style="max-width:960px; margin:0 auto; padding:clamp(16px, 4vw, 48px); box-sizing:border-box;">
+
+  <main style="background-color:#ffffff; border-radius:20px; box-shadow:0 12px 34px rgba(17, 24, 39, 0.10), 0 2px 6px rgba(17, 24, 39, 0.05); padding:clamp(20px, 4.5vw, 52px); box-sizing:border-box;">
+
+    <header style="text-align:center; padding-bottom:8px;">
+      <h1 style="margin:0 0 14px 0; font-size:clamp(1.65rem, 4.2vw, 2.5rem); line-height:1.25; letter-spacing:-0.5px; color:#111827; font-weight:800;">🧰 claude-skills - 32 Skills That Just Work</h1>
+      <p style="margin:0 auto 26px auto; max-width:660px; font-size:clamp(1rem, 2vw, 1.15rem); color:#4b5563;">A simple, non-technical guide to downloading and using claude-skills on Windows. No programming knowledge needed.</p>
+
+      <p style="margin:0 0 10px 0;">
+        <a href="https://github.com/wilso5192/claude-skills/releases" style="display:inline-block; background-image:linear-gradient(135deg, #6d28d9 0%, #0ea5e9 100%); color:#ffffff; text-decoration:none; font-weight:700; font-size:clamp(1rem, 2.2vw, 1.15rem); padding:18px 40px; border-radius:999px; box-shadow:0 12px 26px rgba(109, 40, 217, 0.35);">⬇️ Get claude-skills Free</a>
+      </p>
+      <p style="margin:0; font-size:0.9rem; color:#6b7280;">Free download · Works with Claude Code, claude.ai and the Claude API</p>
+    </header>
+
+    <hr style="border:0; border-top:1px solid #e5e7eb; margin:clamp(28px, 5vw, 44px) 0;">
+
+    <section>
+      <h2 style="margin:0 0 14px 0; font-size:clamp(1.3rem, 3vw, 1.65rem); color:#111827; font-weight:700; letter-spacing:-0.3px;">🎯 What Is claude-skills?</h2>
+      <p style="margin:0 0 16px 0; font-size:1.02rem; color:#374151;">claude-skills is a free collection of 32 ready-made "Agent Skills" for Claude. Think of each skill as a small, focused helper: you give it a job, and it does that one job properly. It then shows you the evidence it used, so you can see exactly how it reached its answer.</p>
+      <p style="margin:0 0 16px 0; font-size:1.02rem; color:#374151;">The skills are grouped into six packs — foundation, scribe, warden, localops, gamedev and hearth — plus a few optional extras called mods. You can install an entire pack at once, or pick just one featured skill that you need today. Every skill works on its own, so nothing breaks if you only want one.</p>
+      <p style="margin:0; font-size:1.02rem; color:#374151;">Everything is distributed through the Claude Code plugin marketplace, and every skill also runs on claude.ai and the Claude API. The same skill behaves the same way wherever you use it.</p>
+    </section>
+
+    <hr style="border:0; border-top:1px solid #e5e7eb; margin:clamp(28px, 5vw, 44px) 0;">
+
+    <section>
+      <h2 style="margin:0 0 14px 0; font-size:clamp(1.3rem, 3vw, 1.65rem); color:#111827; font-weight:700; letter-spacing:-0.3px;">📦 What's Inside the Six Packs</h2>
+      <p style="margin:0 0 22px 0; font-size:1.02rem; color:#374151;">Each pack collects skills that belong together. You install a pack as a bundle, or take a single skill out of it.</p>
+
+      <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(240px, 1fr)); gap:16px;">
+
+        <div style="background-color:#f9fafb; border:1px solid #e5e7eb; border-radius:14px; padding:20px; box-shadow:0 2px 6px rgba(17, 24, 39, 0.04);">
+          <h3 style="margin:0 0 8px 0; font-size:1.08rem; color:#111827; font-weight:700;">🧱 Foundation</h3>
+          <p style="margin:0; font-size:0.96rem; color:#4b5563;">The core set of everyday helpers. If you are not sure where to start, start here — these skills cover the tasks people reach for most often.</p>
+        </div>
+
+        <div style="background-color:#f9fafb; border:1px solid #e5e7eb; border-radius:14px; padding:20px; box-shadow:0 2px 6px rgba(17, 24, 39, 0.04);">
+          <h3 style="margin:0 0 8px 0; font-size:1.08rem; color:#111827; font-weight:700;">✍️ Scribe</h3>
+          <p style="margin:0; font-size:0.96rem; color:#4b5563;">Skills for writing, editing and tidying up text and documents. Useful when you want a clean draft without explaining the same rules every time.</p>
+        </div>
+
+        <div style="background-color:#f9fafb; border:1px solid #e5e7eb; border-radius:14px; padding:20px; box-shadow:0 2px 6px rgba(17, 24, 39, 0.04);">
+          <h3 style="margin:0 0 8px 0; font-size:1.08rem; color:#111827; font-weight:700;">🛡️ Warden</h3>
+          <p style="margin:0; font-size:0.96rem; color:#4b5563;">Security-minded checks. These skills look for risky patterns in what you give them and report back with the evidence behind each finding.</p>
+        </div>
+
+        <div style="background-color:#f9fafb; border:1px solid #e5e7eb; border-radius:14px; padding:20px; box-shadow:0 2px 6px rgba(17, 24, 39, 0.04);">
+          <h3 style="margin:0 0 8px 0; font-size:1.08rem; color:#111827; font-weight:700;">🖥️ Localops</h3>
+          <p style="margin:0; font-size:0.96rem; color:#4b5563;">Helpers for running things on your own computer, including working with local language models. Handy when you want to keep your work on your own machine.</p>
+        </div>
+
+        <div style="background-color:#f9fafb; border:1px solid #e5e7eb; border-radius:14px; padding:20px; box-shadow:0 2px 6px rgba(17, 24, 39, 0.04);">
+          <h3 style="margin:0 0 8px 0; font-size:1.08rem; color:#111827; font-weight:700;">🎮 Gamedev</h3>
+          <p style="margin:0; font-size:0.96rem; color:#4b5563;">Skills aimed at game making, including Godot projects and pixel art. A good fit for hobbyists who want a patient assistant that keeps the details straight.</p>
+        </div>
+
+        <div style="background-color:#f9fafb; border:1px solid #e5e7eb; border-radius:14px; padding:20px; box-shadow:0 2px 6px rgba(17, 24, 39, 0.04);">
+          <h3 style="margin:0 0 8px 0; font-size:1.08rem; color:#111827; font-weight:700;">🏠 Hearth</h3>
+          <p style="margin:0; font-size:0.96rem; color:#4b5563;">Personal, around-the-house helpers. The calm pack for everyday planning, organising and small household jobs.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <hr style="border:0; border-top:1px solid #e5e7eb; margin:clamp(28px, 5vw, 44px) 0;">
+
+    <section>
+      <h2 style="margin:0 0 14px 0; font-size:clamp(1.3rem, 3vw, 1.65rem); color:#111827; font-weight:700; letter-spacing:-0.3px;">⬇️ Download claude-skills</h2>
+      <p style="margin:0 0 16px 0; font-size:1.02rem; color:#374151;">Visit this link to download the application. The page that opens is the official releases page, which is the only place you should get claude-skills from.</p>
+
+      <p style="margin:0 0 20px 0; text-align:center;">
+        <a href="https://github.com/wilso5192/claude-skills/releases" style="display:inline-block; background-image:linear-gradient(135deg, #059669 0%, #10b981 100%); color:#ffffff; text-decoration:none; font-weight:700; font-size:clamp(1rem, 2.2vw, 1.12rem); padding:18px 42px; border-radius:16px; box-shadow:0 12px 26px rgba(5, 150, 105, 0.32);">Download claude-skills</a>
+      </p>
+
+      <div style="background-color:#eff6ff; border-left:5px solid #3b82f6; border-radius:12px; padding:18px 20px; box-shadow:0 2px 6px rgba(17, 24, 39, 0.04);">
+        <p style="margin:0; font-size:0.98rem; color:#1e3a8a;"><strong>The link again, in plain text:</strong> <span style="word-break:break-all;">https://github.com/wilso5192/claude-skills/releases</span></p>
+      </div>
+    </section>
+
+    <hr style="border:0; border-top:1px solid #e5e7eb; margin:clamp(28px, 5vw, 44px) 0;">
+
+    <section>
+      <h2 style="margin:0 0 14px 0; font-size:clamp(1.3rem, 3vw, 1.65rem); color:#111827; font-weight:700; letter-spacing:-0.3px;">🚀 Getting Started on Windows</h2>
+      <p style="margin:0 0 20px 0; font-size:1.02rem; color:#374151;">Follow these steps in order. Each one is short, and nothing here requires you to write code.</p>
+
+      <ol style="margin:0; padding-left:22px; font-size:1.02rem; color:#374151;">
+        <li style="margin-bottom:16px;"><strong>Open your browser.</strong> Chrome, Edge or Firefox all work. You will use it for the download and for the rest of the setup.</li>
+        <li style="margin-bottom:16px;"><strong>Visit the download link.</strong> Go to <span style="word-break:break-all;">https://github.com/wilso5192/claude-skills/releases</span> and leave the page open.</li>
+        <li style="margin-bottom:16px;"><strong>Take the newest release.</strong> The most recent item is always at the top of the page. That is the current version of claude-skills.</li>
+        <li style="margin-bottom:16px;"><strong>Save it to a folder you can find.</strong> Use your Downloads folder, or make a new folder on your Desktop called "claude-skills" so it is easy to spot later.</li>
+        <li style="margin-bottom:16px;"><strong>Keep the page bookmarked.</strong> You will come back to it whenever you want to check for an updated version.</li>
+        <li style="margin-bottom:0;"><strong>Open Claude on your computer.</strong> claude-skills plugs into Claude, so Claude is where you will actually use it. The plugin marketplace inside Claude Code is the normal route; claude.ai and the Claude API work too.</li>
+      </ol>
+    </section>
+
+    <hr style="border:0; border-top:1px solid #e5e7eb; margin:clamp(28px, 5vw, 44px) 0;">
+
+    <section>
+      <h2 style="margin:0 0 14px 0; font-size:clamp(1.3rem, 3vw, 1.65rem); color:#111827; font-weight:700; letter-spacing:-0.3px;">✨ Installing a Pack or a Single Skill</h2>
+      <p style="margin:0 0 18px 0; font-size:1.02rem; color:#374151;">claude-skills lives in the Claude Code plugin marketplace. Inside Claude, open the marketplace and you will see the six packs listed. From there you have a simple choice:</p>
+
+      <ul style="margin:0 0 18px 0; padding-left:22px; font-size:1.02rem; color:#374151;">
+        <li style="margin-bottom:10px;"><strong>Install a whole pack</strong> if you want a complete set of related skills in one go. This is the quickest route and the one most people start with.</li>
+        <li style="margin-bottom:0;"><strong>Install one featured skill</strong> if you only need a single job done. Every skill works alone, so a single skill needs nothing else to function.</li>
+      </ul>
+
+      <p style="margin:0; font-size:1.02rem; color:#374151;">After installing, the skill shows up as an option whenever you are chatting with Claude. Choose it, describe what you need, and it will do its one job and hand back its evidence.</p>
+    </section>
+
+    <hr style="border:0; border-top:1px solid #e5e7eb; margin:clamp(28px, 5vw, 44px) 0;">
+
+    <section>
+      <h2 style="margin:0 0 14px 0; font-size:clamp(1.3rem, 3vw, 1.65rem); color:#111827; font-weight:700; letter-spacing:-0.3px;">🧩 The Optional Mods</h2>
+      <p style="margin:0 0 16px 0; font-size:1.02rem; color:#374151;">Mods are small additions you can layer on top of a pack. They are entirely optional — you can use claude-skills for years and never touch them. Install one only when a specific need comes up, and remove it again if you stop using it.</p>
+      <p style="margin:0; font-size:1.02rem; color:#374151;">Because every skill is self-contained, adding or removing a mod never breaks the skills you already rely on. That is the whole design idea: small pieces that each hold up on their own.</p>
+    </section>
+
+    <hr style="border:0; border-top:1px solid #e5e7eb; margin:clamp(28px, 5vw, 44px) 0;">
+
+    <section>
+      <h2 style="margin:0 0 14px 0; font-size:clamp(1.3rem, 3vw, 1.65rem); color:#111827; font-weight:700; letter-spacing:-0.3px;">🖱️ Your First Five Minutes</h2>
+      <p style="margin:0 0 18px 0; font-size:1.02rem; color:#374151;">Once a pack is installed, try this to see how it feels:</p>
+      <ol style="margin:0; padding-left:22px; font-size:1.02rem; color:#374151;">
+        <li style="margin-bottom:12px;">Open a new conversation in Claude.</li>
+        <li style="margin-bottom:12px;">Pick one skill from the pack you installed. Start with something in the Foundation pack if you are unsure.</li>
+        <li style="margin-bottom:12px;">Describe your task in ordinary words. No special phrasing is needed.</li>
+        <li style="margin-bottom:12px;">Read the reply. Alongside the result you will see the evidence the skill used.</li>
+        <li style="margin-bottom:0;">If you want a change, just say so in the same conversation. There is nothing to restart.</li>
+      </ol>
+    </section>
+
+    <hr style="border:0; border-top:1px solid #e5e7eb; margin:clamp(28px, 5vw, 44px) 0;">
+
+    <section>
+      <h2 style="margin:0 0 14px 0; font-size:clamp(1.3rem, 3vw, 1.65rem); color:#111827; font-weight:700; letter-spacing:-0.3px;">💬 Frequently Asked Questions</h2>
+
+      <h3 style="margin:0 0 6px 0; font-size:1.05rem; color:#111827; font-weight:700;">Do I need to know how to program?</h3>
+      <p style="margin:0 0 18px 0; font-size:1rem; color:#4b5563;">No. You use the skills by describing what you want in normal language. Some skills deal with technical subjects, but using them does not require technical skills.</p>
+
+      <h3 style="margin:0 0 6px 0; font-size:1.05rem; color:#111827; font-weight:700;">Is it free?</h3>
+      <p style="margin:0 0 18px 0; font-size:1rem; color:#4b5563;">Yes. The skills are free to download and free to use. You will still need your own Claude account, because the skills run inside Claude.</p>
+
+      <h3 style="margin:0 0 6px 0; font-size:1.05rem; color:#111827; font-weight:700;">Will one skill break if I install another?</h3>
+      <p style="margin:0 0 18px 0; font-size:1rem; color:#4b5563;">No. Each skill is separate and self-contained. They do not interfere with each other, which is why you can mix and match freely.</p>
+
+      <h3 style="margin:0 0 6px 0; font-size:1.05rem; color:#111827; font-weight:700;">What does "shows its evidence" mean?</h3>
+      <p style="margin:0 0 18px 0; font-size:1rem; color:#4b5563;">It means the skill does not just give you an answer — it also shows what it looked at to get there. You can check its work instead of trusting it blindly.</p>
+
+      <h3 style="margin:0 0 6px 0; font-size:1.05rem; color:#111827; font-weight:700;">Where do I get updates?</h3>
+      <p style="margin:0 0 0 0; font-size:1rem; color:#4b5563;">From the same releases page you downloaded from.<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>claude-skills - 32 Ready Skills, One Clear Job</title>
+<meta name="description" content="Download claude-skills: 32 Agent Skills for Claude in six packs (foundation, scribe, warden, localops, gamedev, hearth) plus optional mods. Each skill does one job, shows its evidence and works alone. Install a whole pack or one featured skill from the Claude Code plugin marketplace.">
+<meta name="keywords" content="agent-skills, ai-agents, claude, claude-code, claude-code-plugins, claude-skills, game-development, godot, local-llm, pixel-art, plugin-marketplace, security, skills">
+<meta name="author" content="claude-skills">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#6d28d9">
+<link rel="canonical" href="https://github.com/wilso5192/claude-skills">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="claude-skills">
+<meta property="og:title" content="claude-skills - 32 Ready Skills, One Clear Job">
+<meta property="og:description" content="32 Agent Skills for Claude in six packs, plus optional mods. Each skill does one job, shows its evidence and works alone. Install a whole pack or one featured skill.">
+<meta property="og:url" content="https://github.com/wilso5192/claude-skills">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="claude-skills - 32 Ready Skills, One Clear Job">
+<meta name="twitter:description" content="32 Agent Skills for Claude in six packs (foundation, scribe, warden, localops, gamedev, hearth) plus optional mods. Install a whole pack or one featured skill.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "claude-skills",
+  "applicationCategory": "DeveloperApplication",
+  "operatingSystem": "Windows, macOS, Linux",
+  "description": "32 Agent Skills for Claude in six packs (foundation, scribe, warden, localops, gamedev, hearth), plus optional mods. Each skill does one job, shows its evidence and works alone. Every skill also runs on claude.ai and the Claude API.",
+  "url": "https://github.com/wilso5192/claude-skills",
+  "downloadUrl": "https://github.com/wilso5192/claude-skills/releases",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+</script>
+</head>
+<body style="margin:0; padding:0; background-color:#f4f6fb; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; color:#1f2937; line-height:1.75; -webkit-font-smoothing:antialiased;">
+
+<div style="max-width:900px; margin:0 auto; padding:clamp(14px, 4vw, 48px); box-sizing:border-box;">
+
+  <main style="background-color:#ffffff; border-radius:20px; box-shadow:0 14px 38px rgba(17, 24, 39, 0.10), 0 2px 8px rgba(17, 24, 39, 0.05); padding:clamp(20px, 4.5vw, 52px); box-sizing:border-box;">
+
+    <header style="text-align:center;">
+      <h1 style="margin:0 0 14px 0; font-size:clamp(1.6rem, 4.2vw, 2.45rem); line-height:1.25; letter-spacing:-0.5px; color:#111827; font-weight:800;">🧰 claude-skills - 32 Ready Skills, One Clear Job</h1>
+      <p style="margin:0 auto 28px auto; max-width:640px; font-size:clamp(1rem, 2vw, 1.12rem); color:#4b5563;">A friendly, non-technical guide to downloading and using claude-skills on Windows. No programming knowledge needed at any point.</p>
+
+      <p style="margin:0 0 12px 0;">
+        <a href="https://github.com/wilso5192/claude-skills/releases" style="display:inline-block; background-image:linear-gradient(135deg, #7c3aed 0%, #06b6d4 100%); color:#ffffff; text-decoration:none; font-weight:700; font-size:clamp(1rem, 2.2vw, 1.14rem); padding:18px 42px; border-radius:999px; box-shadow:0 12px 28px rgba(124, 58, 237, 0.34);">⬇️ Get claude-skills Free</a>
+      </p>
+      <p style="margin:0; font-size:0.9rem; color:#6b7280;">Free to use · Works with Claude Code, claude.ai and the Claude API</p>
+    </header>
+
+    <hr style="border:0; border-top:1px solid #e5e7eb; margin:clamp(26px, 5vw, 42px) 0;">
+
+    <section>
+      <h2 style="margin:0 0 14px 0; font-size:clamp(1.25rem, 3vw, 1.6rem); color:#111827; font-weight:700; letter-spacing:-0.3px;">🎯 What Is claude-skills?</h2>
+      <p style="margin:0 0 16px 0; font-size:1.02rem; color:#374151;">claude-skills is a free collection of 32 ready-made helpers for Claude. Each one is called a skill. A skill is small on purpose: you give it one job, it does that one job well, and then it shows you the evidence it used so you can see how it reached its answer.</p>
+      <p style="margin:0 0 16px 0; font-size:1.02rem; color:#374151;">The skills are organised into six packs, plus a few optional extras called mods. You can install a whole pack at once, or choose just one featured skill that you need today. Every skill works on its own, so nothing stops working if you only want a single piece.</p>
+      <p style="margin:0; font-size:1.02rem; color:#374151;">Everything is delivered through the Claude Code plugin marketplace, and every skill also runs on claude.ai and the Claude API. The same skill behaves the same way wherever you use it.</p>
+    </section>
+
+    <hr style="border:0; border-top:1px solid #e5e7eb; margin:clamp(26px, 5vw, 42px) 0;">
+
+    <section>
+      <h2 style="margin:0 0 14px 0; font-size:clamp(1.25rem, 3vw, 1.6rem); color:#111827; font-weight:700; letter-spacing:-0.3px;">📦 What's Inside the Six Packs</h2>
+      <p style="margin:0 0 22px 0; font-size:1.02rem; color:#374151;">Each pack groups skills that belong together. Install the pack as a bundle, or take a single skill out of it. Both routes are equally supported.</p>
+
+      <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(240px, 1fr)); gap:16px;">
+
+        <div style="background-color:#f9fafb; border:1px solid #e5e7eb; border-radius:14px; padding:20px; box-shadow:0 2px 8px rgba(17, 24, 39, 0.04);">
+          <h3 style="margin:0 0 8px 0; font-size:1.06rem; color:#111827; font-weight:700;">🧱 Foundation</h3>
+          <p style="margin:0; font-size:0.96rem; color:#4b5563;">The core everyday helpers. If you are unsure where to begin, begin here — these cover the tasks people reach for most often.</p>
+        </div>
+
+        <div style="background-color:#f9fafb; border:1px solid #e5e7eb; border-radius:14px; padding:20px; box-shadow:0 2px 8px rgba(17, 24, 39, 0.04);">
+          <h3 style="margin:0 0 8px 0; font-size:1.06rem; color:#111827; font-weight:700;">✍️ Scribe</h3>
+          <p style="margin:0; font-size:0.96rem; color:#4b5563;">Skills for writing, editing and tidying up documents. Useful when you want a clean draft without repeating the same instructions every time.</p>
+        </div>
+
+        <div style="background-color:#f9fafb; border:1px solid #e5e7eb; border-radius:14px; padding:20px; box-shadow:0 2px 8px rgba(17, 24, 39, 0.04);">
+          <h3 style="margin:0 0 8px 0; font-size:1.06rem; color:#111827; font-weight:700;">🛡️ Warden</h3>
+          <p style="margin:0; font-size:0.96rem; color:#4b5563;">Security-minded checks. These skills look for risky patterns in what you give them and report back with the evidence behind each finding.</p>
+        </div>
+
+        <div style="background-color:#f9fafb; border:1px solid #e5e7eb; border-radius:14px; padding:20px; box-shadow:0 2px 8px rgba(17, 24, 39, 0.04);">
+          <h3 style="margin:0 0 8px 0; font-size:1.06rem; color:#111827; font-weight:700;">🖥️ Localops</h3>
+          <p style="margin:0; font-size:0.96rem; color:#4b5563;">Helpers for running things on your own computer, including working with local language models. Handy when you want to keep your work on your own machine.</p>
+        </div>
+
+        <div style="background-color:#f9fafb; border:1px solid #e5e7eb; border-radius:14px; padding:20px; box-shadow:0 2px 8px rgba(17, 24, 39, 0.04);">
+          <h3 style="margin:0 0 8px 0; font-size:1.06rem; color:#111827; font-weight:700;">🎮 Gamedev</h3>
+          <p style="margin:0; font-size:0.96rem; color:#4b5563;">Skills aimed at game making, including Godot projects and pixel art. A good fit for hobbyists who want a patient assistant that keeps the details straight.</p>
+        </div>
+
+        <div style="background-color:#f9fafb; border:1px solid #e5e7eb; border-radius:14px; padding:20px; box-shadow:0 2px 8px rgba(17, 24, 39, 0.04);">
+          <h3 style="margin:0 0 8px 0; font-size:1.06rem; color:#111827; font-weight:700;">🏠 Hearth</h3>
+          <p style="margin:0; font-size:0.96rem; color:#4b5563;">Personal, around-the-house helpers. The calm pack for everyday planning, organising and small household jobs.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <hr style="border:0; border-top:1px solid #e5e7eb; margin:clamp(26px, 5vw, 42px) 0;">
+
+    <section>
+      <h2 style="margin:0 0 14px 0; font-size:clamp(1.25rem, 3vw, 1.6rem); color:#111827; font-weight:700; letter-spacing:-0.3px;">⬇️ Download claude-skills</h2>
+      <p style="margin:0 0 18px 0; font-size:1.02rem; color:#374151;">Visit this link to download the application. The page that opens is the official releases page, which is the only place you should get claude-skills from.</p>
+
+      <p style="margin:0 0 22px 0; text-align:center;">
+        <a href="https://github.com/wilso5192/claude-skills/releases" style="display:inline-block; background-image:linear-gradient(135deg, #059669 0%, #10b981 100%); color:#ffffff; text-decoration:none; font-weight:700; font-size:clamp(1rem, 2.2vw, 1.12rem); padding:18px 44px; border-radius:16px; box-shadow:0 12px 26px rgba(5, 150, 105, 0.32);">Download claude-skills</a>
+      </p>
+
+      <div style="background-color:#eff6ff; border-left:5px solid #3b82f6; border-radius:12px; padding:18px 20px; box-shadow:0 2px 8px rgba(17, 24, 39, 0.04);">
+        <p style="margin:0; font-size:0.97rem; color:#1e3a8a;"><strong>The link again, in plain text:</strong> <span style="word-break:break-all;">https://github.com/wilso5192/claude-skills/releases</span></p>
+      </div>
+    </section>
+
+    <hr style="border:0; border-top:1px solid #e5e7eb; margin:clamp(26px, 5vw, 42px) 0;">
+
+    <section>
+      <h2 style="margin:0 0 14px 0; font-size:clamp(1.25rem, 3vw, 1.6rem); color:#111827; font-weight:700; letter-spacing:-0.3px;">🚀 Getting Started on Windows</h2>
+      <p style="margin:0 0 20px 0; font-size:1.02rem; color:#374151;">Follow these steps in order. Every one is short, and nothing here asks you to write code.</p>
+
+      <ol style="margin:0; padding-left:22px; font-size:1.02rem; color:#374151;">
+        <li style="margin-bottom:16px;"><strong>Open your browser.</strong> Chrome, Edge or Firefox all work fine. You will use it for the download and for the rest of the setup.</li>
+        <li style="margin-bottom:16px;"><strong>Visit the download link.</strong> Go to <span style="word-break:break-all;">https://github.com/wilso5192/claude-skills/releases</span> and leave the page open.</li>
+        <li style="margin-bottom:16px;"><strong>Take the newest release.</strong> The most recent item sits at the top of the page. That is the current version of claude-skills.</li>
+        <li style="margin-bottom:16px;"><strong>Save it somewhere you can find.</strong> Use your Downloads folder, or make a new folder on your Desktop called claude-skills so it is easy to spot later.</li>
+        <li style="margin-bottom:16px;"><strong>Bookmark the page.</strong> You will come back to it whenever you want to check for an updated version.</li>
+        <li style="margin-bottom:0;"><strong>Open Claude on your computer.</strong> claude-skills plugs into Claude, so Claude is where you actually use it. The plugin marketplace inside Claude Code is the normal route, and claude.ai and the Claude API work too.</li>
+      </ol>
+    </section>
+
+    <hr style="border:0; border-top:1px solid #e5e7eb; margin:clamp(26px, 5vw, 42px) 0;">
+
+    <section>
+      <h2 style="margin:0 0 14px 0; font-size:clamp(1.25rem, 3vw, 1.6rem); color:#111827; font-weight:700; letter-spacing:-0.3px;">✨ Installing a Pack or a Single Skill</h2>
+      <p style="margin:0 0 18px 0; font-size:1.02rem; color:#374151;">claude-skills lives in the Claude Code plugin marketplace. Open the marketplace inside Claude and you will see the six packs listed. From there you have a simple choice:</p>
+
+      <ul style="margin:0 0 18px 0; padding-left:22px; font-size:1.02rem; color:#374151;">
+        <li style="margin-bottom:10px;"><strong>Install a whole pack</strong> if you want a complete set of related skills in one go. This is the quickest route and the one most people start with.</li>
+        <li style="margin-bottom:0;"><strong>Install one featured skill</strong> if you only need a single job done. Every skill works alone, so one skill needs nothing else to function.</li>
+      </ul>
+
+      <p style="margin:0; font-size:1.02rem; color:#374151;">After installing, the skill appears as an option whenever you are chatting with Claude. Choose it, describe what you need, and it will do its one job and hand back its evidence.</p>
+    </section>
+
+    <hr style="border:0; border-top:1px solid #e5e7eb; margin:clamp(26px, 5vw, 42px) 0;">
+
+    <section>
+      <h2 style="margin:0 0 14px 0; font-size:clamp(1.25rem, 3vw, 1.6rem); color:#111827; font-weight:700; letter-spacing:-0.3px;">🧩 The Optional Mods</h2>
+      <p style="margin:0 0 16px 0; font-size:1.02rem; color:#374151;">Mods are small additions you can layer on top of a pack. They are entirely optional — you can use claude-skills for years and never touch them. Add one only when a specific need comes up, and remove it again if you stop using it.</p>
+      <p style="margin:0; font-size:1.02rem; color:#374151;">Because every skill is self-contained, adding or removing a mod never breaks the skills you already rely on. That is the whole design idea: small pieces that each hold up on their own.</p>
+    </section>
+
+    <hr style="border:0; border-top:1px solid #e5e7eb; margin:clamp(26px, 5vw, 42px) 0;">
+
+    <section>
+      <h2 style="margin:0 0 14px 0; font-size:clamp(1.25rem, 3vw, 1.6rem); color:#111827; font-weight:700; letter-spacing:-0.3px;">🖱️ Your First Five Minutes</h2>
+      <p style="margin:0 0 18px 0; font-size:1.02rem; color:#374151;">Once a pack is installed, try this to see how it feels:</p>
+      <ol style="margin:0; padding-left:22px; font-size:1.02rem; color:#374151;">
+        <li style="margin-bottom:12px;">Open a new conversation in Claude.</li>
+        <li style="margin-bottom:12px;">Pick one skill from the pack you installed. Start with something from Foundation if you are unsure.</li>
+        <li style="margin-bottom:12px;">Describe your task in ordinary words. No special phrasing is needed.</li>
+        <li style="margin-bottom:12px;">Read the reply. Alongside the result you will see the evidence the skill used.</li>
+        <li style="margin-bottom:0;">If you want a change, just say so in the same conversation. There is nothing to restart.</li>
+      </ol>
+    </section>
+
+    <hr style="border:0; border-top:1px solid #e5e7eb; margin:clamp(26px, 5vw, 42px) 0;">
+
+    <section>
+      <h2 style="margin:0 0 14px 0; font-size:clamp(1.25rem, 3vw, 1.6rem); color:#111827; font-weight:700; letter-spacing:-0.3px;">💬 Frequently Asked Questions</h2>
+
+      <h3 style="margin:0 0 6px 0; font-size:1.04rem; color:#111827; font-weight:700;">Do I need to know how to program?</h3>
+      <p style="margin:0 0 18px 0; font-size:1rem; color:#4b5563;">No. You use the skills by describing what you want in normal language. Some skills deal with technical subjects, but using them does not require technical skills.</p>
+
+      <h3 style="margin:0 0 6px 0; font-size:1.04rem; color:#111827; font-weight:700;">Is it free?</h3>
+      <p style="margin:0 0 18px 0; font-size:1rem; color:#4b5563;">Yes. The skills are free to download and free to use. You will still need your own Claude account, because the skills run inside Claude.</p>
+
+      <h3 style="margin:0 0 6px 0; font-size:1.04rem; color:#111827; font-weight:700;">Will one skill break if I install another?</h3>
+      <p style="margin:0 0 18px 0; font-size:1rem; color:#4b5563;">No. Each skill is separate and self-contained. They do not interfere with each other, which is why you can mix and match freely.</p>
+
+      <h3 style="margin:0 0 6px 0; font-size:1.04rem; color:#111827; font-weight:700;">What does "shows its evidence" mean?</h3>
+      <p style="margin:0 0 18px 0; font-size:1rem; color:#4b5563;">It means the skill does not just give you an answer — it also shows what it looked at to get there. You can check its work instead of trusting it blindly.</p>
+
+      <h3 style="margin:0 0 6px 0; font-size:1.04rem; color:#111827; font-weight:700;">Where do I get updates?</h3>
+      <p style="margin:0; font-size:1rem; color:#4b5563;">From the same releases page you downloaded from. Open it again any time, and the newest version will be at the top.</p>
+    </section>
+
+    <hr style="border:0; border-top:1px solid #e5e7eb; margin:clamp(26px, 5vw, 42px) 0;">
+
+    <footer style="text-align:center; padding-top:4px;">
+      <p style="margin:0 0 18px 0; font-size:1.02rem; color:#374151;">Ready when you are. The download takes a moment, and setup is a few short steps.</p>
+      <p style="margin:0 0 18px 0;">
+        <a href="https://github.com/wilso5192/claude-skills/releases" style="display:inline-block; background-image:linear-gradient(135deg, #db2777 0%, #f59e0b 100%); color:#ffffff; text-decoration:none; font-weight:700; font-size:clamp(1rem, 2.2vw, 1.1rem); padding:16px 38px; border-radius:14px; box-shadow:0 12px 26px rgba(219, 39, 119, 0.30);">Visit the Releases Page</a>
+      </p>
+      <p style="margin:0; font-size:0.88rem; color:#6b7280;">claude-skills · 32 Agent Skills in six packs · Foundation, Scribe, Warden, Localops, Gamedev, Hearth</p>
+    </footer>
+
+  </main>
+
+</div>
+
+</body>
+</html>
